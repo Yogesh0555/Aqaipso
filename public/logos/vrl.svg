@@ -1,0 +1,10 @@
+<svg width="120" height="60" viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="60" rx="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1"/>
+  <!-- Truck icon -->
+  <rect x="25" y="30" width="20" height="12" rx="2" fill="#dc2626" stroke="#991b1b" stroke-width="1"/>
+  <rect x="45" y="32" width="8" height="8" rx="1" fill="#dc2626" stroke="#991b1b" stroke-width="1"/>
+  <circle cx="30" cy="42" r="2" fill="#991b1b"/>
+  <circle cx="50" cy="42" r="2" fill="#991b1b"/>
+  <text x="60" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#dc2626">VRL</text>
+  <text x="60" y="48" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#991b1b">TRANSPORT</text>
+</svg>
